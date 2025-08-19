@@ -90,7 +90,6 @@ function AuthLayout({
             )}
         </div>
       </div>
-      <Footer startupConfig={startupConfig} />
     </div>
   );
 }

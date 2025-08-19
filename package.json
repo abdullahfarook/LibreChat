@@ -152,5 +152,8 @@
       "admin/",
       "packages/"
     ]
+  },
+  "dependencies": {
+    "@librechat/data-schemas": "^0.0.18"
   }
 }

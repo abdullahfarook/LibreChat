@@ -131,26 +131,27 @@ export default function Message(props: TMessageProps) {
                 {isLast && isSubmitting ? (
                   <div className="mt-1 h-[27px] bg-transparent" />
                 ) : (
-                  <SubRow classes="text-xs">
-                    <SiblingSwitch
-                      siblingIdx={siblingIdx}
-                      siblingCount={siblingCount}
-                      setSiblingIdx={setSiblingIdx}
-                    />
-                    <HoverButtons
-                      index={index}
-                      isEditing={edit}
-                      message={message}
-                      enterEdit={enterEdit}
-                      isSubmitting={isSubmitting}
-                      conversation={conversation ?? null}
-                      regenerate={() => regenerateMessage()}
-                      copyToClipboard={copyToClipboard}
-                      handleContinue={handleContinue}
-                      latestMessage={latestMessage}
-                      isLast={isLast}
-                    />
-                  </SubRow>
+                  <span></span>
+                  // <SubRow classes="text-xs">
+                  //   <SiblingSwitch
+                  //     siblingIdx={siblingIdx}
+                  //     siblingCount={siblingCount}
+                  //     setSiblingIdx={setSiblingIdx}
+                  //   />
+                  //   <HoverButtons
+                  //     index={index}
+                  //     isEditing={edit}
+                  //     message={message}
+                  //     enterEdit={enterEdit}
+                  //     isSubmitting={isSubmitting}
+                  //     conversation={conversation ?? null}
+                  //     regenerate={() => regenerateMessage()}
+                  //     copyToClipboard={copyToClipboard}
+                  //     handleContinue={handleContinue}
+                  //     latestMessage={latestMessage}
+                  //     isLast={isLast}
+                  //   />
+                  // </SubRow>
                 )}
               </div>
             </div>

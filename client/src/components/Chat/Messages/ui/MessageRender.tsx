@@ -189,27 +189,28 @@ const MessageRender = memo(
             {hasNoChildren && (isSubmittingFamily === true || isSubmitting) ? (
               <PlaceholderRow isCard={isCard} />
             ) : (
-              <SubRow classes="text-xs">
-                <SiblingSwitch
-                  siblingIdx={siblingIdx}
-                  siblingCount={siblingCount}
-                  setSiblingIdx={setSiblingIdx}
-                />
-                <HoverButtons
-                  index={index}
-                  isEditing={edit}
-                  message={msg}
-                  enterEdit={enterEdit}
-                  isSubmitting={isSubmitting}
-                  conversation={conversation ?? null}
-                  regenerate={handleRegenerateMessage}
-                  copyToClipboard={copyToClipboard}
-                  handleContinue={handleContinue}
-                  latestMessage={latestMessage}
-                  handleFeedback={handleFeedback}
-                  isLast={isLast}
-                />
-              </SubRow>
+              <span></span>
+              // <SubRow classes="text-xs">
+              //   <SiblingSwitch
+              //     siblingIdx={siblingIdx}
+              //     siblingCount={siblingCount}
+              //     setSiblingIdx={setSiblingIdx}
+              //   />
+              //   <HoverButtons
+              //     index={index}
+              //     isEditing={edit}
+              //     message={msg}
+              //     enterEdit={enterEdit}
+              //     isSubmitting={isSubmitting}
+              //     conversation={conversation ?? null}
+              //     regenerate={handleRegenerateMessage}
+              //     copyToClipboard={copyToClipboard}
+              //     handleContinue={handleContinue}
+              //     latestMessage={latestMessage}
+              //     handleFeedback={handleFeedback}
+              //     isLast={isLast}
+              //   />
+              // </SubRow>
             )}
           </div>
         </div>

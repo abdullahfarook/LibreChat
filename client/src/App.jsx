@@ -29,6 +29,25 @@ const App = () => {
 
   return (
     <QueryClientProvider client={queryClient}>
+
+    <RecoilRoot>
+
+    <ThemeProvider
+            // Only pass initialTheme and themeRGB if environment theme exists
+            // This allows localStorage values to persist when no env theme is set
+            {...(envTheme && { initialTheme: 'system', themeRGB: envTheme })}
+          >
+            <RouterProvider router={router} />
+            </ThemeProvider>
+    </RecoilRoot>
+    </QueryClientProvider>
+
+
+  );
+
+
+  return (
+    <QueryClientProvider client={queryClient}>
       <RecoilRoot>
         <LiveAnnouncer>
           <ThemeProvider

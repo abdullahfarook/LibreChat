@@ -18,13 +18,7 @@ export default function ChatRoute() {
   const { data: startupConfig } = useGetStartupConfig();
   const { isAuthenticated, user } = useAuthRedirect();
 
-  const setIsTemporary = useRecoilCallback(
-    ({ set }) =>
-      (value: boolean) => {
-        set(temporaryStore.isTemporary, value);
-      },
-    [],
-  );
+ 
   useAppStartup({ startupConfig, user });
 
   const index = 0;
@@ -46,13 +40,6 @@ export default function ChatRoute() {
 
   const isTemporaryChat = conversation && conversation.expiredAt ? true : false;
 
-  useEffect(() => {
-    if (conversationId !== Constants.NEW_CONVO && !isTemporaryChat) {
-      setIsTemporary(false);
-    } else if (isTemporaryChat) {
-      setIsTemporary(isTemporaryChat);
-    }
-  }, [conversationId, isTemporaryChat, setIsTemporary]);
 
   /** This effect is mainly for the first conversation state change on first load of the page.
    *  Adjusting this may have unintended consequences on the conversation state.
@@ -147,8 +134,6 @@ export default function ChatRoute() {
   }
 
   return (
-    <ToolCallsMapProvider conversationId={conversation.conversationId ?? ''}>
-      <ChatView index={index} />
-    </ToolCallsMapProvider>
+    <ChatView index={index} />
   );
 }

@@ -8,7 +8,6 @@ import {
   TwoFactorScreen,
   RequestPasswordReset,
 } from '~/components/Auth';
-import AgentMarketplace from '~/components/Agents/Marketplace';
 import { OAuthSuccess, OAuthError } from '~/components/OAuth';
 import { AuthContextProvider } from '~/hooks/AuthContext';
 import RouteErrorBoundary from './RouteErrorBoundary';
@@ -17,7 +16,6 @@ import LoginLayout from './Layouts/Login';
 import dashboardRoutes from './Dashboard';
 import ShareRoute from './ShareRoute';
 import ChatRoute from './ChatRoute';
-import Search from './Search';
 import Root from './Root';
 
 const AuthLayout = () => (
@@ -101,18 +99,6 @@ export const router = createBrowserRouter([
           {
             path: 'c/:conversationId?',
             element: <ChatRoute />,
-          },
-          {
-            path: 'search',
-            element: <Search />,
-          },
-          {
-            path: 'agents',
-            element: <AgentMarketplace />,
-          },
-          {
-            path: 'agents/:category',
-            element: <AgentMarketplace />,
           },
         ],
       },

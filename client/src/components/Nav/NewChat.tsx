@@ -67,7 +67,7 @@ export default function NewChat({
           }
         />
         <div className="flex gap-0.5">
-          {headerButtons}
+          
 
           <TooltipAnchor
             description={localize('com_ui_new_chat')}

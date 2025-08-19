@@ -105,14 +105,7 @@ export default function Message(props: TMessageProps) {
                   </MessageContext.Provider>
                 </div>
               </div>
-              <SubRow classes="text-xs">
-                <SiblingSwitch
-                  siblingIdx={siblingIdx}
-                  siblingCount={siblingCount}
-                  setSiblingIdx={setSiblingIdx}
-                />
-                <MinimalHoverButtons message={message} searchResults={searchResults} />
-              </SubRow>
+              
             </div>
           </div>
         </div>
