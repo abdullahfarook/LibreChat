@@ -71,14 +71,13 @@ export default function Message(props: TMessageProps) {
               <div className={cn('select-none font-semibold', fontSize)}>{messageLabel}</div>
               <div className="flex-col gap-1 md:gap-3">
                 <div className="flex max-w-full flex-grow flex-col gap-0">
-                  <MessageContext.Provider
+                  {/* <MessageContext.Provider
                     value={{
                       messageId,
                       isExpanded: false,
                       conversationId: conversation?.conversationId,
                     }}
                   >
-                    {/* Legacy Plugins */}
                     {message.plugin && <Plugin plugin={message.plugin} />}
                     {message.content ? (
                       <SearchContent
@@ -102,7 +101,7 @@ export default function Message(props: TMessageProps) {
                         setSiblingIdx={setSiblingIdx ?? (() => ({}))}
                       />
                     )}
-                  </MessageContext.Provider>
+                  </MessageContext.Provider> */}
                 </div>
               </div>
               
@@ -110,13 +109,13 @@ export default function Message(props: TMessageProps) {
           </div>
         </div>
       </div>
-      <MultiMessage
+      {/* <MultiMessage
         key={messageId}
         messageId={messageId}
         messagesTree={children ?? []}
         currentEditId={currentEditId}
         setCurrentEditId={setCurrentEditId}
-      />
+      /> */}
     </>
   );
 }

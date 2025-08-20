@@ -154,8 +154,7 @@ const ContentRender = memo(
         </div>
 
         <div
-          className={cn(
-            'relative flex w-11/12 flex-col',
+          className={cn('relative flex w-11/12 flex-col',
             msg.isCreatedByUser ? 'user-turn' : 'agent-turn',
           )}
         >

@@ -41,14 +41,15 @@ export default function MultiMessage({
   }
 
   return (
-    <Message
-      key={message.messageId}
-      message={message}
-      currentEditId={currentEditId}
-      setCurrentEditId={setCurrentEditId}
-      siblingIdx={messagesTree.length - siblingIdx - 1}
-      siblingCount={messagesTree.length}
-      setSiblingIdx={setSiblingIdxRev}
-    />
+    <></>
+    // <Message
+    //   key={message.messageId}
+    //   message={message}
+    //   currentEditId={currentEditId}
+    //   setCurrentEditId={setCurrentEditId}
+    //   siblingIdx={messagesTree.length - siblingIdx - 1}
+    //   siblingCount={messagesTree.length}
+    //   setSiblingIdx={setSiblingIdxRev}
+    // />
   );
 }
